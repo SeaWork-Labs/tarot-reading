@@ -1,0 +1,31 @@
+MIT License
+
+Copyright (c) 2026 wb-skills
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+内容来源说明
+
+本技能的中文牌义、牌阵说明、解读方法论与场景话术均为原创撰写，未翻译任何既有的塔罗技能文本。
+
+其中属于公有领域的对应关系（78 张牌的名称与编号、Rider-Waite-Smith 图像序列、Golden Dawn 体系的元素与星象归属、希伯来字母对应）被用作事实基础，不属于任何人可主张的独创表达。牌面描述依据公有领域图像自行撰写。
+
+`scripts/cardcast.py` 为本技能原创代码，可独立运行，不依赖本技能的任何文本文件。
